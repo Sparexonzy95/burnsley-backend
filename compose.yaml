@@ -22,7 +22,7 @@ services:
       POSTGRES_USER: ${POSTGRES_USER:-burnsley}
       MEDIA_ROOT: /app/uploads
     ports:
-      - '127.0.0.1:8000:8000'
+      - '127.0.0.1:${API_PORT:-8002}:8000'
     volumes:
       - media_data:/app/uploads
     depends_on:

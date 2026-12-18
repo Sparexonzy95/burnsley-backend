@@ -9,6 +9,12 @@ def error(request, status, message, code=None, fields=None):
     if code: data['code']=code
     if fields: data['fieldErrors']=fields
     return JsonResponse(data,status=status)
+def _allowed_origins():
+    origins=set(getattr(settings,'CMS_ORIGINS',[]) or [])
+    single=getattr(settings,'CMS_ORIGIN','')
+    if single: origins.add(single.rstrip('/'))
+    return origins
+
 class ApiMiddleware:
     def __init__(self,get_response): self.get_response=get_response
     def __call__(self,request):
@@ -18,17 +24,18 @@ class ApiMiddleware:
             try: request.META['REMOTE_ADDR']=str(ipaddress.ip_address(candidate))
             except ValueError: pass
         origin=request.headers.get('Origin')
+        allowed_origin=bool(origin and origin.rstrip('/') in _allowed_origins())
         webhook=request.path=='/public/enquiries'
         if webhook and origin:
             response=error(request,403,'Server-to-server only.')
         elif request.method=='OPTIONS':
-            response=HttpResponse(status=204) if origin==settings.CMS_ORIGIN else error(request,403,'Origin not permitted.')
-        elif not webhook and request.method in ('POST','PATCH','DELETE') and (origin!=settings.CMS_ORIGIN or request.headers.get('X-Requested-With')!='burnsley-cms'):
+            response=HttpResponse(status=204) if allowed_origin else error(request,403,'Origin not permitted.')
+        elif not webhook and request.method in ('POST','PATCH','DELETE') and (not allowed_origin or request.headers.get('X-Requested-With')!='burnsley-cms'):
             response=error(request,403,'Request origin not permitted.','csrf_failed')
         else:
             response=self.get_response(request)
-        if not webhook and origin==settings.CMS_ORIGIN:
-            response['Access-Control-Allow-Origin']=settings.CMS_ORIGIN
+        if not webhook and allowed_origin:
+            response['Access-Control-Allow-Origin']=origin
             response['Access-Control-Allow-Credentials']='true'
             response['Access-Control-Allow-Methods']='GET, POST, PATCH, DELETE, OPTIONS'
             response['Access-Control-Allow-Headers']='Content-Type, X-Requested-With, Accept, If-Match'

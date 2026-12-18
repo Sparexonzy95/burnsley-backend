@@ -5,9 +5,28 @@ DEBUG = os.getenv('DJANGO_DEBUG') == '1'
 SECRET_KEY = os.environ.get('DJANGO_SECRET_KEY', '')
 if not SECRET_KEY or (not DEBUG and len(SECRET_KEY) < 50):
     raise RuntimeError('Configure DJANGO_SECRET_KEY (at least 50 characters in production).')
-ALLOWED_HOSTS = os.getenv('DJANGO_ALLOWED_HOSTS', 'localhost,127.0.0.1').split(',')
+ALLOWED_HOSTS = [x.strip() for x in os.getenv('DJANGO_ALLOWED_HOSTS', 'localhost,127.0.0.1,104.237.5.144,api.burnsleytechnologies.com,burnsleytechnologies.com,api.burnsley.com,burnsley.com').split(',') if x.strip()]
+DEFAULT_CMS_ORIGINS = ','.join([
+    'http://localhost:5173',
+    'http://127.0.0.1:5173',
+    'http://localhost:3000',
+    'http://127.0.0.1:3000',
+    'https://104.237.5.144:8445',
+    'https://cms.burnsleytechnologies.com',
+    'https://burnsleytechnologies.com',
+    'https://www.burnsleytechnologies.com',
+    'https://cms.burnsley.com',
+    'https://burnsley.com',
+    'https://www.burnsley.com',
+    'https://cms.burnsley.co.uk',
+    'https://burnsley.co.uk',
+    'https://www.burnsley.co.uk',
+])
 CMS_ORIGIN = os.getenv('CMS_ORIGIN', 'http://localhost:5173' if DEBUG else '')
-if not DEBUG and not CMS_ORIGIN.startswith('https://'):
+CMS_ORIGINS = [x.strip().rstrip('/') for x in os.getenv('CMS_ORIGINS', DEFAULT_CMS_ORIGINS).split(',') if x.strip()]
+if CMS_ORIGIN and CMS_ORIGIN.rstrip('/') not in CMS_ORIGINS:
+    CMS_ORIGINS.append(CMS_ORIGIN.rstrip('/'))
+if not DEBUG and CMS_ORIGIN and not CMS_ORIGIN.startswith('https://'):
     raise RuntimeError('Configure HTTPS CMS_ORIGIN.')
 ROOT_URLCONF = 'config.urls'
 INSTALLED_APPS = ['django.contrib.auth','django.contrib.contenttypes','django.contrib.sessions','apps.accounts']
@@ -23,7 +42,7 @@ SESSION_ENGINE = 'django.contrib.sessions.backends.db'
 SESSION_COOKIE_NAME = 'burnsley_dev_session' if DEBUG else '__Host-burnsley_session'
 SESSION_COOKIE_SECURE = not DEBUG
 SESSION_COOKIE_HTTPONLY = True
-SESSION_COOKIE_SAMESITE = 'Strict'
+SESSION_COOKIE_SAMESITE = os.getenv('SESSION_COOKIE_SAMESITE', 'None' if not DEBUG else 'Lax')
 SESSION_COOKIE_PATH = '/'
 SESSION_COOKIE_AGE = 43200
 SESSION_SAVE_EVERY_REQUEST = False
@@ -62,9 +81,11 @@ SECURE_CONTENT_TYPE_NOSNIFF = True
 API_ORIGIN = os.getenv('API_ORIGIN','http://localhost:8000' if DEBUG else '')
 from urllib.parse import urlsplit
 if not DEBUG:
-    origins=[urlsplit(x) for x in (API_ORIGIN,CMS_ORIGIN,MEDIA_ORIGIN)]
-    if any(o.scheme!='https' or not o.hostname or o.path not in ('','/') or o.query or o.fragment or o.username for o in origins) or len({o.netloc for o in origins})!=3:
-        raise RuntimeError('Configure distinct HTTPS API, CMS and media origins.')
+    if not API_ORIGIN or not MEDIA_ORIGIN:
+        raise RuntimeError('Configure HTTPS API_ORIGIN and MEDIA_ORIGIN.')
+    origins=[urlsplit(x) for x in (API_ORIGIN,MEDIA_ORIGIN)]
+    if any(o.scheme!='https' or not o.hostname or o.path not in ('','/') or o.query or o.fragment or o.username for o in origins) or len({o.netloc for o in origins})!=2:
+        raise RuntimeError('Configure distinct HTTPS API and media origins.')
 if any(len(x)!=64 or any(c not in '0123456789abcdef' for c in x) for x in ENQUIRY_TOKEN_HASHES):
     raise RuntimeError('ENQUIRY_TOKEN_HASHES must contain SHA-256 hex digests.')
 
