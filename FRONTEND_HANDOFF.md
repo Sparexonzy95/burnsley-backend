@@ -12,25 +12,36 @@ http://localhost:8000
 http://localhost:8081
 ```
 
-**API Base (Production)**
+**API Base (Production / Live VPS)**
 ```text
-https://api.burnsleytechnologies.com
+https://104.237.5.144:8443
 ```
-*(No `/v1` prefix. Keep CMS and API on the same site so `SameSite=Strict` cookies are sent; serve `MEDIA_ORIGIN` from a separate HTTPS origin.)*
+
+**Media Origin (Production / Live VPS)**
+```text
+https://104.237.5.144:8444
+```
+*(No `/v1` prefix. Temporary IP + port endpoints until domain DNS is attached.)*
+
+**Swagger UI & OpenAPI Schema**
+```text
+https://104.237.5.144:8443/docs/
+https://104.237.5.144:8443/schema/
+```
 
 **Health Check**
 ```text
-GET /healthz   →   200 { "status": "ok" }
+GET https://104.237.5.144:8443/healthz   →   200 { "status": "ok" }
 ```
 
 **Frontend Environment Variables**
 ```env
 # CMS (Vite)
-VITE_API_URL=http://localhost:8000
+VITE_API_URL=https://104.237.5.144:8443
 
 # Public Website (Next.js server-side)
-BURNSLEY_API_URL=http://localhost:8000
-BURNSLEY_ENQUIRY_WEBHOOK_URL=http://localhost:8000/public/enquiries
+BURNSLEY_API_URL=https://104.237.5.144:8443
+BURNSLEY_ENQUIRY_WEBHOOK_URL=https://104.237.5.144:8443/public/enquiries
 BURNSLEY_ENQUIRY_WEBHOOK_TOKEN=<website-secret>
 ```
 
@@ -70,13 +81,13 @@ On writes, send `{ "id": "<uuid>" }` (or a full `ImageRef`; the backend ignores 
 
 ## Authentication (CMS)
 
-Authentication uses **Django server-side sessions** (`burnsley_dev_session` locally; `__Host-burnsley_session` in production with `Secure`, `HttpOnly`, `SameSite=Strict`).
+Authentication uses **Django server-side sessions** (`burnsley_dev_session` locally; `__Host-burnsley_session` in production with `Secure`, `HttpOnly`, `SameSite=None`).
 - Do **not** use JWT or bearer tokens for CMS sessions.
 - Do **not** store passwords or session tokens in `localStorage` or `sessionStorage`.
 - Always pass `credentials: "include"` on authenticated requests.
 - On all `POST`, `PATCH`, and `DELETE` requests from the CMS, send:
   - `X-Requested-With: burnsley-cms`
-  - `Origin` matching the configured `CMS_ORIGIN`
+  - `Origin` matching an allowed `CMS_ORIGINS` entry (`http://localhost:5173`, `http://localhost:3000`, `https://104.237.5.144:8445`, `https://*.burnsleytechnologies.com`, `https://*.burnsley.com`, `https://*.burnsley.co.uk`)
 - All accounts are **administrators** (`role: "admin"`). There is **no** OTP challenge, public signup, role selector, or email-based invitation/password-reset flow.
 
 ### Auth Endpoints

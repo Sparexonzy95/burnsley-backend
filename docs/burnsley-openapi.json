@@ -7,12 +7,16 @@
   },
   "servers": [
     {
+      "url": "https://104.237.5.144:8443",
+      "description": "Live VPS (temporary IP)"
+    },
+    {
       "url": "http://localhost:8000",
       "description": "Local development"
     },
     {
       "url": "https://api.burnsleytechnologies.com",
-      "description": "Production VPS"
+      "description": "Production domain (planned)"
     }
   ],
   "paths": {

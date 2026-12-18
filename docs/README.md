@@ -27,39 +27,42 @@ docker compose up -d api media worker
 
 ## Production VPS Deployment
 
+Last updated: 18 December 2026.
+
 ### Live Service Endpoints
 
-| Service | URL Pattern |
+| Service | Live URL |
 |---|---|
-| API Base | `https://api.burnsleytechnologies.com` |
-| Swagger UI | `https://api.burnsleytechnologies.com/docs/` |
-| OpenAPI Schema | `https://api.burnsleytechnologies.com/schema/` |
-| Health Check | `https://api.burnsleytechnologies.com/healthz` |
-| Isolated Media | `https://media.burnsleytechnologies.com` |
+| API Base | `https://104.237.5.144:8443` |
+| Swagger UI | `https://104.237.5.144:8443/docs/` |
+| OpenAPI Schema | `https://104.237.5.144:8443/schema/` |
+| Health Check | `https://104.237.5.144:8443/healthz` |
+| Isolated Media | `https://104.237.5.144:8444` |
+
+*(Temporary IP + port endpoints until DNS/domain names are attached; runs alongside Okoroma on the same VPS without port conflicts.)*
 
 ### Server Architecture
 
-- **Application stack:** Docker Compose (`api`, `db`, `media`, optional `worker`)
-- **Application server:** Gunicorn (internal container port `8000`, never exposed directly)
-- **Database:** PostgreSQL (database-backed sessions, rate counters, audit log, and mail queue—no Redis/Celery required)
-- **Reverse proxy:** Host Nginx (`deploy/host.nginx.example.conf`) terminating TLS
-- **Media service:** Isolated Nginx container (`deploy/media.nginx.conf`) serving `uploads/` cookielessly on a separate HTTPS origin
-- **Environment file:** `.env` (never committed; `DJANGO_DEBUG=0`, 50+ char `DJANGO_SECRET_KEY`)
+- **Application directory:** `/var/www/burnsley-backend`
+- **Python environment:** `/var/www/burnsley-backend/.venv`
+- **Application server:** Gunicorn (`burnsley-api.service`)
+- **Gunicorn upstream:** `127.0.0.1:8002`
+- **Database:** PostgreSQL (`burnsley` DB / `burnsley` user; database-backed sessions, rate counters, audit log, and mail queue)
+- **Reverse proxy:** Host Nginx (`/etc/nginx/sites-available/burnsley-api`)
+- **Media directory:** `/var/www/burnsley-backend/uploads` (served directly by Nginx on `8444`, cookieless)
+- **Environment file:** `/var/www/burnsley-backend/.env` (`600` permissions, never committed)
 
 ### SSL / HTTPS & Origins
 
-- Public HTTP traffic must redirect to HTTPS (`SECURE_SSL_REDIRECT=1`, HSTS enabled).
-- Configure three distinct HTTPS origins:
-  - `API_ORIGIN` (e.g. `https://api.burnsleytechnologies.com`)
-  - `CMS_ORIGIN` (e.g. `https://cms.burnsleytechnologies.com` — must be **same-site** with `API_ORIGIN` for `SameSite=Strict` cookies)
-  - `MEDIA_ORIGIN` (e.g. `https://media.burnsleytechnologies.com` — cookieless static origin)
-- Use Let's Encrypt / Certbot with automatic renewal (`certbot renew --dry-run`) and keep ports `80` and `443` open on the host firewall while keeping PostgreSQL, Gunicorn, and media container ports bound to `127.0.0.1` only.
+- Uses the VPS's trusted Let's Encrypt IP certificate (`/etc/letsencrypt/live/104.237.5.144/fullchain.pem` & `privkey.pem`).
+- `CMS_ORIGINS` allows `http://localhost:5173`, `http://127.0.0.1:5173`, `http://localhost:3000`, `https://104.237.5.144:8445`, `burnsleytechnologies.com`, `burnsley.com`, and `burnsley.co.uk`.
+- `SESSION_COOKIE_SECURE=True` and `SESSION_COOKIE_SAMESITE=None` so cross-origin CMS sessions work during development and across domains.
 
 ### Production Security
 
-- `SESSION_COOKIE_SECURE=True`, `SESSION_COOKIE_HTTPONLY=True`, `SESSION_COOKIE_SAMESITE=Strict`, `__Host-burnsley_session`
+- `SESSION_COOKIE_SECURE=True`, `SESSION_COOKIE_HTTPONLY=True`, `SESSION_COOKIE_SAMESITE=None`, `__Host-burnsley_session`
 - Argon2 password hashing + `CHECK_BREACHED_PASSWORDS=1` (k-anonymous HIBP prefix lookup)
-- Origin + `X-Requested-With: burnsley-cms` enforcement on all CMS write requests
+- Origin allowlist + `X-Requested-With: burnsley-cms` enforcement on all CMS write requests
 - EXIF-stripping + WebP re-encoding for raster uploads, strict XML sanitization + PNG rasterization for SVGs, and `409 media_in_use` delete protection
 - Server-to-server Bearer token (`ENQUIRY_TOKEN_HASHES` SHA-256 digests) for `POST /public/enquiries`
 
@@ -67,16 +70,14 @@ docker compose up -d api media worker
 
 - **Bootstrap / Reset Admin:**
   ```bash
-  docker compose exec api python manage.py create_admin --email <email> --name "<name>"
-  docker compose exec api python manage.py reset_admin --email <email>
+  cd /var/www/burnsley-backend
+  set -a && source .env && set +a
+  export POSTGRES_HOST=127.0.0.1 MEDIA_ROOT=/var/www/burnsley-backend/uploads
+  .venv/bin/python manage.py create_admin --email <email> --name "<name>"
+  .venv/bin/python manage.py reset_admin --email <email>
   ```
 - **Daily Retention Cleanup (cron):**
   ```bash
-  docker compose exec -T api python manage.py purge_expired
+  cd /var/www/burnsley-backend && set -a && source .env && set +a && POSTGRES_HOST=127.0.0.1 .venv/bin/python manage.py purge_expired
   ```
   *(Purges enquiries after 24 months, audit events after 12 months, expired sessions, and stale rate counters.)*
-- **Pre-launch Checks:**
-  ```bash
-  docker compose run --rm api python manage.py check --deploy
-  docker compose run --rm api python manage.py makemigrations --check --dry-run
-  ```
