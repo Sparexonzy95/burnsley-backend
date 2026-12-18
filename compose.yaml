@@ -1,0 +1,55 @@
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-burnsley}
+      POSTGRES_USER: ${POSTGRES_USER:-burnsley}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set database password}
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U "$$POSTGRES_USER" -d "$$POSTGRES_DB"']
+      interval: 5s
+      timeout: 3s
+      retries: 15
+    restart: unless-stopped
+  api:
+    build: .
+    env_file: .env
+    environment:
+      POSTGRES_HOST: db
+      POSTGRES_DB: ${POSTGRES_DB:-burnsley}
+      POSTGRES_USER: ${POSTGRES_USER:-burnsley}
+      MEDIA_ROOT: /app/uploads
+    ports:
+      - '127.0.0.1:8000:8000'
+    volumes:
+      - media_data:/app/uploads
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+    command: [gunicorn, 'config.wsgi:application', '--bind', '0.0.0.0:8000', '--workers', '3', '--timeout', '60', '--access-logfile', '-']
+  worker:
+    build: .
+    env_file: .env
+    environment:
+      POSTGRES_HOST: db
+      POSTGRES_DB: ${POSTGRES_DB:-burnsley}
+      POSTGRES_USER: ${POSTGRES_USER:-burnsley}
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+    command: [sh, '-c', 'while true; do python manage.py process_mail; sleep 60; done']
+  media:
+    image: nginx:stable-alpine
+    ports:
+      - '127.0.0.1:8081:80'
+    volumes:
+      - media_data:/usr/share/nginx/html:ro
+      - ./deploy/media.nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    restart: unless-stopped
+volumes:
+  db_data:
+  media_data:

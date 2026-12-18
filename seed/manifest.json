@@ -1,0 +1,1051 @@
+{
+  "media": [
+    {
+      "id": "ecceb7d5-c487-4cf6-b8c4-2b702a63b447",
+      "file": "ecceb7d5-c487-4cf6-b8c4-2b702a63b447.webp",
+      "filename": "speckeye-technology.png",
+      "sourcePath": "public/partners/speckeye-technology.png",
+      "sha256": "482ff2c6da200297050ed9fcf838e5b52cb6660c1f3776980561e6a2e21f4879",
+      "mimeType": "image/webp",
+      "size": 27276,
+      "width": 1200,
+      "height": 242,
+      "alt": "Speckeye Technology logo",
+      "kind": "logo",
+      "logoShape": "wide"
+    },
+    {
+      "id": "7aee865b-fcac-477b-82a2-fdefc4006681",
+      "file": "7aee865b-fcac-477b-82a2-fdefc4006681.webp",
+      "filename": "burnsley-summer-camp-certificates.jpg",
+      "sourcePath": "public/images/client/burnsley-summer-camp-certificates.jpg",
+      "sha256": "19453a1aec3b74d6e5e38b7e1bad50617257bfbcf150809d60b09c7ded60b0aa",
+      "mimeType": "image/webp",
+      "size": 912158,
+      "width": 2400,
+      "height": 1800,
+      "alt": "Summer camp participants and Burnsley staff holding up their BurnsleyTech Academy certificates",
+      "kind": "image",
+      "logoShape": ""
+    },
+    {
+      "id": "24efb066-9783-4781-8c21-499e2a7fd93c",
+      "file": "24efb066-9783-4781-8c21-499e2a7fd93c.webp",
+      "filename": "rivers-state-university-logo.jpg",
+      "sourcePath": "public/images/rivers-state-university-logo.jpg",
+      "sha256": "ed8c05dafe32aee7dd90b026b1ac6611f88de7957800166727701b6cccf96821",
+      "mimeType": "image/webp",
+      "size": 43686,
+      "width": 556,
+      "height": 551,
+      "alt": "Rivers State University crest",
+      "kind": "logo",
+      "logoShape": "square"
+    },
+    {
+      "id": "9602356b-3872-4f9d-9712-411f4c656cc0",
+      "file": "9602356b-3872-4f9d-9712-411f4c656cc0.webp",
+      "filename": "NSEHeaderReal.png",
+      "sourcePath": "photos/NSEHeaderReal.png",
+      "sha256": "ef58d44b3a2c9a9c0003b8c1dca516950447eea86a3926582069a1ba9cee279b",
+      "mimeType": "image/webp",
+      "size": 15956,
+      "width": 673,
+      "height": 170,
+      "alt": "Nigerian Society of Engineers logo",
+      "kind": "logo",
+      "logoShape": "wide"
+    },
+    {
+      "id": "3b3e7a2e-c1e5-46b3-8e28-3c1ba7334c14",
+      "file": "3b3e7a2e-c1e5-46b3-8e28-3c1ba7334c14.webp",
+      "filename": "logo_totalenergies.webp",
+      "sourcePath": "photos/logo_totalenergies.webp",
+      "sha256": "2e27cad4131c0a6b66c09fe9862c1825e57c8b0ffa117fa14167c2ec43261866",
+      "mimeType": "image/webp",
+      "size": 6808,
+      "width": 208,
+      "height": 152,
+      "alt": "TotalEnergies logo",
+      "kind": "logo",
+      "logoShape": "square"
+    },
+    {
+      "id": "239a9e55-b171-47a5-8d42-f048a8d37fbe",
+      "file": "239a9e55-b171-47a5-8d42-f048a8d37fbe.webp",
+      "filename": "indorama.jpg",
+      "sourcePath": "photos/indorama.jpg",
+      "sha256": "6d5f82a0a66f3108deb5ba0e17900a9acafdc682934a7b58c45f613952557ba5",
+      "mimeType": "image/webp",
+      "size": 3726,
+      "width": 245,
+      "height": 52,
+      "alt": "Indorama logo",
+      "kind": "logo",
+      "logoShape": "wide"
+    },
+    {
+      "id": "dc0cee5a-5b29-4d1a-9257-3d4c225589d9",
+      "file": "dc0cee5a-5b29-4d1a-9257-3d4c225589d9.webp",
+      "filename": "chisco-logo.svg",
+      "sourcePath": "photos/chisco-logo.svg",
+      "sha256": "c2b1ae92ab23e1e112efcb9fd7f9c96830cb153727771122747798b8d444d6a2",
+      "mimeType": "image/webp",
+      "size": 108664,
+      "width": 1200,
+      "height": 443,
+      "alt": "Chisco Motors logo",
+      "kind": "logo",
+      "logoShape": "wide"
+    },
+    {
+      "id": "141beb0e-e3ff-431b-b30b-ebe5e5c192a3",
+      "file": "141beb0e-e3ff-431b-b30b-ebe5e5c192a3.webp",
+      "filename": "FIDIC_logo_293-text.jpg",
+      "sourcePath": "photos/FIDIC_logo_293-text.jpg",
+      "sha256": "42a39b4835a51fd8a40293d6162bebccd8034bca3d156e80e955f1cdf4b6a85e",
+      "mimeType": "image/webp",
+      "size": 61346,
+      "width": 2400,
+      "height": 441,
+      "alt": "FIDIC logo",
+      "kind": "logo",
+      "logoShape": "wide"
+    },
+    {
+      "id": "7709d800-5dcd-4d93-9e54-b3337907c868",
+      "file": "7709d800-5dcd-4d93-9e54-b3337907c868.webp",
+      "filename": "Digivate.svg",
+      "sourcePath": "photos/Digivate.svg",
+      "sha256": "b6295f14f6467593c5257d20272b77553f4a05dc96d17132ed67ef71cfef5fa6",
+      "mimeType": "image/webp",
+      "size": 29192,
+      "width": 1200,
+      "height": 1200,
+      "alt": "Digivate360 logo",
+      "kind": "logo",
+      "logoShape": "square"
+    },
+    {
+      "id": "3305e438-56f4-47c8-aaf7-1ae8223efc06",
+      "file": "3305e438-56f4-47c8-aaf7-1ae8223efc06.webp",
+      "filename": "burnsley-telematics-installation.jpg",
+      "sourcePath": "public/images/client/burnsley-telematics-installation.jpg",
+      "sha256": "bffd3b10ece268f422d075f0855861f2c03c6e72d955a8d38ae77a59adaab346",
+      "mimeType": "image/webp",
+      "size": 377102,
+      "width": 1800,
+      "height": 2400,
+      "alt": "Contextual photograph of a vehicle monitoring installation with a laptop map interface",
+      "kind": "image",
+      "logoShape": ""
+    },
+    {
+      "id": "6d391655-0908-486f-9484-f6a56211d6fb",
+      "file": "6d391655-0908-486f-9484-f6a56211d6fb.webp",
+      "filename": "burnsley-tracking-device.jpg",
+      "sourcePath": "public/images/client/burnsley-tracking-device.jpg",
+      "sha256": "779f3b9ee19eb439359a220b8de4f18c8c3a17a64eea806558d7e3eac4896b5b",
+      "mimeType": "image/webp",
+      "size": 498064,
+      "width": 2400,
+      "height": 1800,
+      "alt": "Photograph of a vehicle tracking device on a work surface",
+      "kind": "image",
+      "logoShape": ""
+    },
+    {
+      "id": "e991f6cf-961a-4b7f-9c7c-86d27aaaf377",
+      "file": "e991f6cf-961a-4b7f-9c7c-86d27aaaf377.webp",
+      "filename": "burnsley-technical-workshop.jpg",
+      "sourcePath": "public/images/client/burnsley-technical-workshop.jpg",
+      "sha256": "9f774f43ccf6fef5cd72d0f16b0773901a05ff1d17dc332f92a2e64efca28c9a",
+      "mimeType": "image/webp",
+      "size": 85552,
+      "width": 1280,
+      "height": 768,
+      "alt": "Contextual technical workshop photograph with a map interface on a laptop",
+      "kind": "image",
+      "logoShape": ""
+    },
+    {
+      "id": "4c86743a-c0ac-4582-9f60-3d49db712390",
+      "file": "4c86743a-c0ac-4582-9f60-3d49db712390.webp",
+      "filename": "catamaran-Group-of-Companies-768x758-1.png",
+      "sourcePath": "photos/catamaran-Group-of-Companies-768x758-1.png",
+      "sha256": "19f5efddb509aa0934bbeb8041f482a93b54cbeade16f5bbf14864bc7fe44000",
+      "mimeType": "image/webp",
+      "size": 19960,
+      "width": 768,
+      "height": 758,
+      "alt": "Catamaran Group logo",
+      "kind": "logo",
+      "logoShape": "square"
+    },
+    {
+      "id": "6a521152-7ede-4220-8689-34a306995990",
+      "file": "6a521152-7ede-4220-8689-34a306995990.webp",
+      "filename": "burnsley-technical-workshop.jpg",
+      "sourcePath": "public/images/client/burnsley-technical-workshop.jpg",
+      "sha256": "9f774f43ccf6fef5cd72d0f16b0773901a05ff1d17dc332f92a2e64efca28c9a",
+      "mimeType": "image/webp",
+      "size": 85552,
+      "width": 1280,
+      "height": 768,
+      "alt": "Contextual technical workshop photograph for engineering and surveying work",
+      "kind": "image",
+      "logoShape": ""
+    },
+    {
+      "id": "5cd319b9-25da-4c86-ae03-b04dc15d4c30",
+      "file": "5cd319b9-25da-4c86-ae03-b04dc15d4c30.webp",
+      "filename": "burnsley-consultation.jpg",
+      "sourcePath": "public/images/client/burnsley-consultation.jpg",
+      "sha256": "cfdeff8cf33e218be4a94569f353bcbf1eff0ac95197842799a186233059ed62",
+      "mimeType": "image/webp",
+      "size": 405266,
+      "width": 2400,
+      "height": 1800,
+      "alt": "Contextual consultation photograph for technology and surveying work",
+      "kind": "image",
+      "logoShape": ""
+    },
+    {
+      "id": "490b4175-8505-487b-9788-f73521a2d1c1",
+      "file": "490b4175-8505-487b-9788-f73521a2d1c1.webp",
+      "filename": "burnsley-conference-registration.jpg",
+      "sourcePath": "public/images/client/burnsley-conference-registration.jpg",
+      "sha256": "038cbafcc03986a377347df397badb7e7672dc741af64d1f1f9a3354e40d538a",
+      "mimeType": "image/webp",
+      "size": 522612,
+      "width": 2400,
+      "height": 1800,
+      "alt": "Contextual photograph of Burnsley team members demonstrating technology at an event",
+      "kind": "image",
+      "logoShape": ""
+    },
+    {
+      "id": "40ff5ac5-bd5b-427f-858f-833389b4f557",
+      "file": "40ff5ac5-bd5b-427f-858f-833389b4f557.webp",
+      "filename": "burnsley-multi-service-kiosk.jpg",
+      "sourcePath": "public/images/client/burnsley-multi-service-kiosk.jpg",
+      "sha256": "f7b2ad4a8e9a33739c71d8d22772caa060d94f9eeee76e2aa46ebf68656dbe20",
+      "mimeType": "image/webp",
+      "size": 377256,
+      "width": 1800,
+      "height": 1738,
+      "alt": "A freestanding multi-service kiosk with a touchscreen menu beside a Multi-Service Kiosk banner",
+      "kind": "image",
+      "logoShape": ""
+    }
+  ],
+  "insights": [
+    {
+      "slug": "speckeye-technology-visits-burnsley-port-harcourt",
+      "title": "Speckeye Technology Visits Burnsley Technologies Limited in Port Harcourt",
+      "introduction": "Burnsley welcomed a visit from Speckeye Technology in Port Harcourt, adding another chapter to a relationship that includes work on digital self-service technology.",
+      "category": "Company News",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Burnsley Technologies Limited welcomed representatives of Speckeye Technology to Port Harcourt, bringing together two companies with a shared interest in applying digital technology to everyday business processes."
+        },
+        {
+          "type": "paragraph",
+          "text": "The visit forms part of a wider professional relationship between Burnsley and Speckeye. Burnsley's historical project material records a collaboration on a multi-service digital kiosk designed to help organisations handle customer interactions more efficiently."
+        },
+        {
+          "type": "paragraph",
+          "text": "That work gives useful context to the relationship. At conferences and exhibitions, visitors may need to subscribe to a publication, make a payment, provide identification or complete a form. These are familiar activities, but they often involve several separate manual steps. The kiosk concept brought those activities together through a touchscreen interface and connected devices."
+        },
+        {
+          "type": "heading",
+          "id": "from-customer-interaction-to-a-digital-workflow",
+          "text": "From customer interaction to a digital workflow"
+        },
+        {
+          "type": "paragraph",
+          "text": "One application described in the project material was for Gambeta News, a platform covering African infrastructure and publishing AfriStructure Magazine. Its events and exhibitions created a need for a more convenient way to manage subscriptions, publication purchases and visitor information."
+        },
+        {
+          "type": "paragraph",
+          "text": "Burnsley and Speckeye's documented solution combined an interactive display with identification technology, digital forms, signature capture, payment and printing capabilities. Relevant information could then be passed to a back-office system through a network connection. The objective was to reduce the manual steps involved in routine customer transactions and organise the information collected."
+        },
+        {
+          "type": "heading",
+          "id": "the-value-of-technical-collaboration",
+          "text": "The value of technical collaboration"
+        },
+        {
+          "type": "paragraph",
+          "text": "Projects of this kind require different parts of a system to work together: the customer interface, physical hardware, software, information handling and operational support. They also depend on a clear understanding of what people are trying to do at the point of service."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Port Harcourt visit marks another point of contact in that professional relationship. The separate kiosk project offers a practical example of what collaboration between the two companies has involved: combining specialist hardware and software around a recognisable business need."
+        },
+        {
+          "type": "paragraph",
+          "text": "For Burnsley, the relationship is a relevant example of how specialist technology partnerships can connect product capabilities with practical business requirements."
+        }
+      ],
+      "relatedArticles": [],
+      "seo": {
+        "title": "Speckeye Technology Visits Burnsley Technologies Limited in Port Harcourt",
+        "description": "Burnsley welcomed a visit from Speckeye Technology in Port Harcourt, adding another chapter to a relationship that includes work on digital self-service technology."
+      },
+      "summary": "Burnsley welcomed a visit from Speckeye Technology in Port Harcourt, adding another chapter to a relationship that includes work on digital self-service technology.",
+      "featuredImage": {
+        "id": "ecceb7d5-c487-4cf6-b8c4-2b702a63b447"
+      },
+      "imageMode": "logo",
+      "author": "",
+      "cta": {
+        "label": "Read the Speckeye Case Study",
+        "href": "/case-studies/speckeye-technology"
+      },
+      "featured": true
+    },
+    {
+      "slug": "burnsley-summer-digital-skills-camp",
+      "title": "Burnsley Technologies Limited Hosts Summer Digital Skills Camp",
+      "introduction": "Burnsley brought digital skills learning into focus through a summer camp, giving participants an opportunity to engage with technology in a practical setting.",
+      "category": "Training & Development",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Burnsley Technologies Limited hosted a summer digital skills camp focused on giving participants opportunities to learn and engage with technology."
+        },
+        {
+          "type": "paragraph",
+          "text": "Digital skills become easier to understand when people can move beyond hearing about them and begin working with the tools themselves. A classroom with computers, questions and shared learning creates a very different experience from simply reading about what technology can do."
+        },
+        {
+          "type": "paragraph",
+          "text": "Photographs from the camp show participants working with laptops in a shared learning setting. It is a straightforward scene: people gathered around computers, giving time and attention to learning rather than just talking about technology in the abstract."
+        },
+        {
+          "type": "heading",
+          "id": "making-room-for-practical-learning",
+          "text": "Making room for practical learning"
+        },
+        {
+          "type": "paragraph",
+          "text": "For people at an early stage of learning, time spent navigating software, solving small problems and asking questions can help make unfamiliar ideas less intimidating. It also introduces the habits that matter in a technology environment: patience, curiosity, communication and the willingness to try a different approach when something does not work the first time."
+        },
+        {
+          "type": "paragraph",
+          "text": "The camp sits alongside Burnsley's commercial work in vehicle telematics, technology procurement and consulting. While those services address business requirements, an educational programme creates a different kind of contact with technology - one centred on learning and developing confidence."
+        },
+        {
+          "type": "paragraph",
+          "text": "Burnsley's summer camp is an example of the company's involvement in digital skills activity in its community. Its wider significance lies in making space for people to engage with technology directly and consider where those skills might take them next."
+        }
+      ],
+      "relatedArticles": [],
+      "seo": {
+        "title": "Burnsley Technologies Limited Hosts Summer Digital Skills Camp",
+        "description": "Burnsley brought digital skills learning into focus through a summer camp, giving participants an opportunity to engage with technology in a practical setting."
+      },
+      "summary": "Burnsley brought digital skills learning into focus through a summer camp, giving participants an opportunity to engage with technology in a practical setting.",
+      "featuredImage": {
+        "id": "7aee865b-fcac-477b-82a2-fdefc4006681"
+      },
+      "imageMode": "photo",
+      "author": "",
+      "cta": {
+        "label": "Learn About Burnsley",
+        "href": "/about"
+      }
+    },
+    {
+      "slug": "rivers-state-university-technology-event",
+      "title": "Rivers State University Invites Burnsley Technologies Limited to Technology Event",
+      "introduction": "Burnsley received an invitation from Rivers State University to participate in a university technology event, creating an opportunity for engagement between industry and academia.",
+      "category": "Events",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Burnsley Technologies Limited received an invitation from Rivers State University to participate in a university technology event."
+        },
+        {
+          "type": "paragraph",
+          "text": "Universities and technology businesses approach many of the same questions from different directions. Academic work creates room to investigate ideas and develop technical knowledge. Businesses often see those ideas tested against budgets, operating conditions, customer needs and the practical limits of delivery."
+        },
+        {
+          "type": "paragraph",
+          "text": "An event that brings the two communities into contact can open up useful conversations about skills, emerging technologies and the challenges faced by organisations outside the classroom."
+        },
+        {
+          "type": "paragraph",
+          "text": "For Burnsley, the invitation was relevant to its work in technology consulting, procurement and vehicle telematics. Those activities require an understanding not only of equipment and software, but also of how people learn to use them and how technology fits into day-to-day operations."
+        },
+        {
+          "type": "paragraph",
+          "text": "For Burnsley, the invitation offered a point of connection with the university's technology community and the broader conversation between technical education and the demands of professional work."
+        }
+      ],
+      "relatedArticles": [],
+      "seo": {
+        "title": "Rivers State University Invites Burnsley Technologies Limited to Technology Event",
+        "description": "Burnsley received an invitation to a technology event organised by Rivers State University, creating an opportunity for engagement between industry and academia."
+      },
+      "summary": "Burnsley received an invitation to a technology event organised by Rivers State University, creating an opportunity for engagement between industry and academia.",
+      "featuredImage": {
+        "id": "24efb066-9783-4781-8c21-499e2a7fd93c"
+      },
+      "imageMode": "logo",
+      "author": "",
+      "cta": {
+        "label": "Discover Our Services",
+        "href": "/services"
+      }
+    },
+    {
+      "slug": "nigeria-society-of-engineers-software-training",
+      "title": "Nigerian Society of Engineers Collaborates with Burnsley Technologies on Software Training for Professional Engineers",
+      "introduction": "Burnsley and the Nigerian Society of Engineers collaborated on software training for professional engineers, connecting engineering practice with the use of digital tools.",
+      "category": "Professional Development",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Burnsley Technologies Limited collaborated with the Nigerian Society of Engineers on software training for professional engineers."
+        },
+        {
+          "type": "paragraph",
+          "text": "Engineering work has always depended on sound technical judgement. Increasingly, that judgement is supported by software used to organise information, develop designs, examine data and communicate findings. Learning to use those tools well is an important part of keeping professional practice current."
+        },
+        {
+          "type": "paragraph",
+          "text": "The collaboration brought a technology company and a professional engineering body together around that practical need. For Burnsley, whose work crosses technology consulting and infrastructure-related applications, the subject sits close to the company's experience of helping organisations choose and use technical systems."
+        },
+        {
+          "type": "heading",
+          "id": "connecting-software-with-professional-practice",
+          "text": "Connecting software with professional practice"
+        },
+        {
+          "type": "paragraph",
+          "text": "Software training is most useful when it relates to the problems engineers encounter in their work. The value is not simply in learning where buttons are located, but in understanding when a tool is appropriate, how to interpret its output and how it fits within an existing technical process."
+        },
+        {
+          "type": "paragraph",
+          "text": "This is also why professional development remains relevant well beyond the start of an engineering career. Tools change, workflows evolve, and employers expect teams to work effectively with digital information. Opportunities to learn in a professional setting help make that transition more manageable."
+        },
+        {
+          "type": "paragraph",
+          "text": "At the centre of the collaboration was a practical subject: helping professional engineers engage with software as part of their continuing development. It is an area where technical expertise and the ability to work confidently with digital tools increasingly meet."
+        },
+        {
+          "type": "paragraph",
+          "text": "The engagement is part of Burnsley's record of working at the intersection of engineering knowledge and practical technology."
+        }
+      ],
+      "relatedArticles": [],
+      "seo": {
+        "title": "Nigerian Society of Engineers Collaborates with Burnsley Technologies on Software Training for Professional Engineers",
+        "description": "Burnsley and the Nigerian Society of Engineers collaborated on software training for professional engineers, connecting engineering practice with the use of digital tools."
+      },
+      "summary": "Burnsley and the Nigerian Society of Engineers collaborated on software training for professional engineers, connecting engineering practice with the use of digital tools.",
+      "featuredImage": {
+        "id": "9602356b-3872-4f9d-9712-411f4c656cc0"
+      },
+      "imageMode": "logo",
+      "author": "",
+      "cta": {
+        "label": "Explore Technology Consulting",
+        "href": "/services/technology-consulting"
+      }
+    },
+    {
+      "slug": "totalenergies-telematics-invitation",
+      "title": "TotalEnergies Invites Burnsley Technologies Limited to Showcase Telematics Solution and Bid for Three-Year Contract",
+      "introduction": "An invitation from Total E&P Nigeria brought Burnsley's DIMSS vehicle-monitoring concept into discussions about driver safety, vehicle visibility and fleet operations.",
+      "category": "Industry Engagement",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Burnsley Technologies Limited was invited to present a vehicle telematics solution to Total Exploration & Production Nigeria Limited, now associated with the TotalEnergies brand, as part of an opportunity involving vehicle-monitoring services."
+        },
+        {
+          "type": "paragraph",
+          "text": "The engagement concerned a problem familiar to organisations operating vehicles across demanding road networks: how to understand what is happening to vehicles between departure and arrival, and how to identify driving patterns that may create risks for people, equipment and operations."
+        },
+        {
+          "type": "paragraph",
+          "text": "Burnsley's historical case study describes the development of DIMSS - the Driver Improvement Monitoring and Security System - in response to fleet-monitoring and driver-safety requirements. The proposed approach combined vehicle location information with diagnostic data, journey records and alerts about driving behaviour."
+        },
+        {
+          "type": "heading",
+          "id": "what-dimss-was-designed-to-address",
+          "text": "What DIMSS was designed to address"
+        },
+        {
+          "type": "paragraph",
+          "text": "A location marker on a map can show where a vehicle is, but fleet operators may also need to understand how it got there. DIMSS was described as supporting trip histories, route playback and information about speed, stops and journey times."
+        },
+        {
+          "type": "paragraph",
+          "text": "The solution material also sets out ways of reviewing driving events, including harsh braking, acceleration, cornering, speeding and extended idling. Additional capabilities described in the case study include in-vehicle audible alerts, driver identification, geofencing, vehicle-status information and video relating to selected events."
+        },
+        {
+          "type": "paragraph",
+          "text": "The practical idea was to connect the information collected from a vehicle with decisions about road safety and fleet management. Rather than treating every incident as an isolated occurrence, the system concept brought different types of information into a more structured picture."
+        },
+        {
+          "type": "heading",
+          "id": "a-practical-response-to-a-defined-requirement",
+          "text": "A practical response to a defined requirement"
+        },
+        {
+          "type": "paragraph",
+          "text": "The invitation concerned a demonstration and tender opportunity for vehicle-monitoring services. Burnsley's contribution to the discussion was the DIMSS solution and the detailed approach it took to fleet visibility and driver safety."
+        },
+        {
+          "type": "paragraph",
+          "text": "The work is an example of responding to a specific operational problem with a system designed around the information fleet teams need."
+        }
+      ],
+      "relatedArticles": [],
+      "seo": {
+        "title": "TotalEnergies Invites Burnsley Technologies Limited to Showcase Telematics Solution and Bid for Three-Year Contract",
+        "description": "An invitation from Total E&P Nigeria brought Burnsley's DIMSS vehicle-monitoring concept into discussions about driver safety, vehicle visibility and fleet operations."
+      },
+      "summary": "An invitation from Total E&P Nigeria brought Burnsley's DIMSS vehicle-monitoring concept into discussions about driver safety, vehicle visibility and fleet operations.",
+      "featuredImage": {
+        "id": "3b3e7a2e-c1e5-46b3-8e28-3c1ba7334c14"
+      },
+      "imageMode": "logo",
+      "author": "",
+      "cta": {
+        "label": "Explore the TotalEnergies Case Study",
+        "href": "/case-studies/totalenergies"
+      }
+    },
+    {
+      "slug": "indorama-petrochemicals-telematics-invitation",
+      "title": "Indorama Petrochemicals Invites Burnsley Technologies Limited to Showcase Telematics Solution and Tender",
+      "introduction": "Burnsley was invited to present its vehicle telematics solution to Indorama Petrochemicals as part of a potential procurement opportunity.",
+      "category": "Industry Engagement",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Burnsley Technologies Limited received an invitation from Indorama Petrochemicals to showcase its vehicle telematics solution and take part in a tender opportunity."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vehicle operations are a supporting part of many industrial businesses. Whether journeys involve people, supplies or routine operational movements, managers need an accurate view of fleet activity and a way to follow up on concerns that arise on the road."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vehicle telematics can support that work by bringing together location records, journey information and driving-event data. In Burnsley's historical technology material, these are among the areas addressed by the company's DIMSS monitoring concept."
+        },
+        {
+          "type": "paragraph",
+          "text": "The invitation from Indorama provided an opportunity to present Burnsley's approach in an industrial context."
+        },
+        {
+          "type": "paragraph",
+          "text": "Burnsley's work in this area centres on identifying what an organisation needs to know about its vehicles and assessing how technology can help make that information accessible to the people responsible for operations and safety."
+        }
+      ],
+      "relatedArticles": [],
+      "seo": {
+        "title": "Indorama Petrochemicals Invites Burnsley Technologies Limited to Showcase Telematics Solution and Tender",
+        "description": "Burnsley was invited to present its vehicle telematics solution to Indorama Petrochemicals as part of a potential procurement opportunity."
+      },
+      "summary": "Burnsley was invited to present its vehicle telematics solution to Indorama Petrochemicals as part of a potential procurement opportunity.",
+      "featuredImage": {
+        "id": "239a9e55-b171-47a5-8d42-f048a8d37fbe"
+      },
+      "imageMode": "logo",
+      "author": "",
+      "cta": {
+        "label": "Explore Vehicle Telematics",
+        "href": "/services/vehicle-telematics"
+      }
+    },
+    {
+      "slug": "chisco-motors-telematics-invitation",
+      "title": "Chisco Motors Invites Burnsley Technologies Limited to Showcase Telematics Solution",
+      "introduction": "Burnsley received an invitation from Chisco Motors to showcase its vehicle telematics solution in a transport-focused business setting.",
+      "category": "Industry Engagement",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Burnsley Technologies Limited received an invitation from Chisco Motors to showcase its vehicle telematics solution."
+        },
+        {
+          "type": "paragraph",
+          "text": "In passenger and commercial transport, vehicles are central to the service being delivered. Operators need to keep track of journeys and understand how vehicles are being used, while maintaining attention to driver behaviour and safety on the road."
+        },
+        {
+          "type": "paragraph",
+          "text": "Those practical requirements help explain the relevance of fleet monitoring. Information about trips, vehicle positions and driving events can give an operator a clearer record of activity and a basis for examining issues that need follow-up."
+        },
+        {
+          "type": "paragraph",
+          "text": "Burnsley's historical DIMSS material describes technology intended to bring such information together, including GPS tracking, journey records, driver behaviour monitoring and safety-related reporting. The Chisco Motors invitation gave the company an opportunity to present its thinking to a business directly involved in transport."
+        },
+        {
+          "type": "paragraph",
+          "text": "The invitation created an opening for Burnsley to discuss fleet-monitoring technology with a transport operator - an audience for whom journey information, vehicle use and road safety are everyday operational concerns."
+        }
+      ],
+      "relatedArticles": [],
+      "seo": {
+        "title": "Chisco Motors Invites Burnsley Technologies Limited to Showcase Telematics Solution",
+        "description": "Burnsley received an invitation from Chisco Motors to showcase its vehicle telematics solution in a transport-focused business setting."
+      },
+      "summary": "Burnsley received an invitation from Chisco Motors to showcase its vehicle telematics solution in a transport-focused business setting.",
+      "featuredImage": {
+        "id": "dc0cee5a-5b29-4d1a-9257-3d4c225589d9"
+      },
+      "imageMode": "logo",
+      "author": "",
+      "cta": {
+        "label": "Discover Our Vehicle Telematics Service",
+        "href": "/services/vehicle-telematics"
+      }
+    },
+    {
+      "slug": "george-okoroma-fidic-africa-digital-magazine",
+      "title": "George Okoroma Collaborates with FIDIC Africa for Launch of Digital Magazine",
+      "introduction": "George Okoroma helped lead the launch of the FIDIC Africa e-Magazine in 2026, supporting market outreach and a new platform for African engineering perspectives.",
+      "category": "Industry & Publications",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "In early 2026, FIDIC Africa set out to launch an electronic magazine for the continent's consulting engineering community. The idea was not simply to create another publication. It needed to give engineers and infrastructure organisations a place to share their work, while establishing a financially sustainable way to keep the publication going."
+        },
+        {
+          "type": "paragraph",
+          "text": "George Okoroma became involved in taking the idea from brief to launch. In an account he published after the project, he describes a focused three-month effort, with planning and outreach between February and April ahead of a May 2026 launch alongside the FIDIC Africa Infrastructure Conference."
+        },
+        {
+          "type": "heading",
+          "id": "taking-an-idea-into-the-market",
+          "text": "Taking an idea into the market"
+        },
+        {
+          "type": "paragraph",
+          "text": "The work went beyond the visual design of a magazine. George describes developing a route to market, reaching out to engineering and infrastructure organisations, and making the case for participation. The magazine had to serve its professional audience and establish a credible commercial proposition for advertisers and contributors."
+        },
+        {
+          "type": "paragraph",
+          "text": "In his published account, George reported engagement with more than 200 organisations, interest from more than 30 companies, and nine paid placements during the launch effort."
+        },
+        {
+          "type": "paragraph",
+          "text": "The launch was a team effort. George credited colleagues responsible for design, editing, writing and finance, as well as the industry professionals whose contributions helped shape the first edition."
+        },
+        {
+          "type": "heading",
+          "id": "connecting-engineering-expertise-with-a-wider-audience",
+          "text": "Connecting engineering expertise with a wider audience"
+        },
+        {
+          "type": "paragraph",
+          "text": "Engineering projects often generate ideas, experience and lessons that deserve to travel beyond the organisations directly involved. A well-edited digital magazine creates another route for those perspectives to reach fellow practitioners, potential collaborators and the wider infrastructure community."
+        },
+        {
+          "type": "paragraph",
+          "text": "For Burnsley, this is a relevant story about the wider professional activity of George Okoroma. The magazine was a FIDIC Africa initiative led by George and its project team."
+        }
+      ],
+      "relatedArticles": [],
+      "seo": {
+        "title": "George Okoroma Collaborates with FIDIC Africa for Launch of Digital Magazine",
+        "description": "George Okoroma helped lead the launch of the FIDIC Africa e-Magazine in 2026, supporting market outreach and a new platform for African engineering perspectives."
+      },
+      "summary": "George Okoroma helped lead the launch of the FIDIC Africa e-Magazine in 2026, supporting market outreach and a new platform for African engineering perspectives.",
+      "featuredImage": {
+        "id": "141beb0e-e3ff-431b-b30b-ebe5e5c192a3"
+      },
+      "imageMode": "logo",
+      "author": "",
+      "cta": {
+        "label": "About Burnsley",
+        "href": "/about"
+      }
+    },
+    {
+      "slug": "call-bob-nigeria-vehicle-telematics",
+      "title": "Call Bob Nigeria Uses Vehicle Telematics Solution Provided by Burnsley Technologies Limited",
+      "introduction": "Call Bob Nigeria worked with Burnsley on in-vehicle monitoring technology designed to improve fleet visibility and support short-term vehicle leasing operations.",
+      "category": "Client Applications",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "When a vehicle is hired for a short assignment, the operator needs more than confirmation that it has left the depot. The team may need to know where it is, whether it is following the expected route and what to do if another customer suddenly needs a replacement vehicle. Those questions are particularly familiar in short-term leasing and logistics."
+        },
+        {
+          "type": "paragraph",
+          "text": "Call Bob Nigeria worked with Burnsley Technologies Limited on a vehicle-monitoring and driver-improvement solution for its operations. In a May 2020 interview with BusinessDay, Call Bob chairman Engr. George Chukwulewa Okoroma described how the companies collaborated on technology installed in vehicles to provide real-time visibility and help the business respond when a vehicle needed attention or replacement."
+        },
+        {
+          "type": "heading",
+          "id": "fleet-information-that-supports-day-to-day-decisions",
+          "text": "Fleet information that supports day-to-day decisions"
+        },
+        {
+          "type": "paragraph",
+          "text": "The interview describes a business serving requests for short-term vehicle hire, including journeys connected with the oil and gas sector. Such work can involve changing destinations, urgent requests and a need to keep vehicles available when plans change."
+        },
+        {
+          "type": "paragraph",
+          "text": "The fleet technology discussed in the interview included tracking and driver-improvement functions. George described using the information to follow vehicle locations and routes, and noted the potential value of camera-based analysis and geofencing when reviewing safety or operational concerns."
+        },
+        {
+          "type": "paragraph",
+          "text": "For the people coordinating vehicles, the value lies in the decisions the information makes possible. Knowing where a vehicle is can help a team answer a customer's question, check an unexpected diversion or organise a replacement without relying entirely on telephone updates."
+        },
+        {
+          "type": "heading",
+          "id": "a-documented-application-of-burnsleys-telematics-work",
+          "text": "A documented application of Burnsley's telematics work"
+        },
+        {
+          "type": "paragraph",
+          "text": "Unlike a demonstration invitation or a proposed tender, the Call Bob account describes technology being put into use. It is a practical example of Burnsley's work intersecting with a real transport and logistics operation."
+        },
+        {
+          "type": "paragraph",
+          "text": "The account records Call Bob and Burnsley working together to apply fleet-monitoring technology to vehicle operations."
+        }
+      ],
+      "relatedArticles": [],
+      "seo": {
+        "title": "Call Bob Nigeria Uses Vehicle Telematics Solution Provided by Burnsley Technologies Limited",
+        "description": "Call Bob Nigeria worked with Burnsley on in-vehicle monitoring technology designed to improve fleet visibility and support short-term vehicle leasing operations."
+      },
+      "summary": "Call Bob Nigeria worked with Burnsley on in-vehicle monitoring technology designed to improve fleet visibility and support short-term vehicle leasing operations.",
+      "featuredImage": null,
+      "imageMode": "photo",
+      "author": "",
+      "cta": {
+        "label": "Explore Vehicle Telematics",
+        "href": "/services/vehicle-telematics"
+      },
+      "heroFallback": {
+        "label": "Call Bob Nigeria"
+      }
+    },
+    {
+      "slug": "digivate360-metaboostyourbusinessng-campaign",
+      "title": "Digivate360 Collaborates with Burnsley Technologies Limited on Meta BoostYourBusinessNG Campaign",
+      "introduction": "Burnsley Technologies collaborated with Digivate360 on the Meta BoostYourBusinessNG campaign, connecting its digital technology interests with a business-focused initiative.",
+      "category": "Partnerships & Digital Skills",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Burnsley Technologies Limited collaborated with Digivate360 in connection with the Meta BoostYourBusinessNG campaign."
+        },
+        {
+          "type": "paragraph",
+          "text": "For many businesses, digital tools are now part of how customers discover services, ask questions and stay in touch. The challenge is often not simply gaining access to a platform, but understanding how it fits the way a particular business operates."
+        },
+        {
+          "type": "paragraph",
+          "text": "Campaigns focused on digital business development create room to discuss those practical questions. They can also connect technology knowledge with the everyday decisions faced by business owners and teams working to improve how they communicate and serve customers."
+        },
+        {
+          "type": "paragraph",
+          "text": "The collaboration with Digivate360 is part of Burnsley's record of participating in technology-related initiatives beyond its core vehicle telematics and procurement activities. It reflects an interest in applying digital technology to business needs."
+        },
+        {
+          "type": "paragraph",
+          "text": "The relationship brings together a digital-business campaign and Burnsley's interest in helping organisations make practical use of technology. It is a different setting from fleet monitoring or specialist equipment, but it begins with a similar question: what does a business need a digital tool to do, and how can people use it with confidence?"
+        }
+      ],
+      "relatedArticles": [],
+      "seo": {
+        "title": "Digivate360 Collaborates with Burnsley Technologies Limited on Meta BoostYourBusinessNG Campaign",
+        "description": "Burnsley Technologies collaborated with Digivate360 on the Meta BoostYourBusinessNG campaign, connecting its digital technology interests with a business-focused initiative."
+      },
+      "summary": "Burnsley Technologies collaborated with Digivate360 on the Meta BoostYourBusinessNG campaign, connecting its digital technology interests with a business-focused initiative.",
+      "featuredImage": {
+        "id": "7709d800-5dcd-4d93-9e54-b3337907c868"
+      },
+      "imageMode": "logo",
+      "author": "",
+      "cta": {
+        "label": "Explore Technology Consulting",
+        "href": "/services/technology-consulting"
+      }
+    }
+  ],
+  "case-studies": [
+    {
+      "slug": "totalenergies",
+      "title": "Intelligent Fleet Monitoring and Driver Safety",
+      "kind": "project-story",
+      "summary": "Burnsley developed DIMSS, an integrated vehicle monitoring solution designed to address fleet visibility, driver behaviour and road-safety requirements identified through its engagement with Total E&P Nigeria.",
+      "industry": "Energy operations",
+      "technologyCategory": "Vehicle Telematics",
+      "seo": {
+        "title": "Intelligent Fleet Monitoring and Driver Safety | Burnsley Technologies",
+        "description": "A Burnsley case study about DIMSS, vehicle monitoring, fleet visibility and driver safety requirements identified through engagement with Total E&P Nigeria."
+      },
+      "clientName": "TotalEnergies",
+      "clientLogo": {
+        "id": "3b3e7a2e-c1e5-46b3-8e28-3c1ba7334c14"
+      },
+      "images": {
+        "hero": {
+          "id": "3305e438-56f4-47c8-aaf7-1ae8223efc06"
+        },
+        "feature": {
+          "id": "6d391655-0908-486f-9484-f6a56211d6fb"
+        },
+        "response": {
+          "id": "e991f6cf-961a-4b7f-9c7c-86d27aaaf377"
+        }
+      },
+      "details": [],
+      "relatedServices": [
+        "vehicle-telematics"
+      ],
+      "relatedSectors": [],
+      "sections": [
+        {
+          "id": "context",
+          "heading": "Visibility across a demanding fleet environment.",
+          "paragraphs": [
+            "Total Exploration & Production Nigeria Limited operated a substantial vehicle fleet and faced challenges associated with road safety, driver behaviour, vehicle reliability and journey monitoring.",
+            "The engagement illustrates Burnsley's approach to using vehicle monitoring technology to address operational and road-safety challenges."
+          ]
+        },
+        {
+          "id": "challenge",
+          "heading": "Information for safer fleet oversight.",
+          "paragraphs": [
+            "Fleet managers needed greater visibility into vehicle location, driver behaviour, travel history and events that could affect operational safety.",
+            "Vehicle location",
+            "Driver behaviour",
+            "Travel history",
+            "Road-safety events",
+            "Vehicle reliability",
+            "Operational reporting"
+          ]
+        },
+        {
+          "id": "response",
+          "heading": "An integrated monitoring and security system.",
+          "paragraphs": [
+            "Burnsley developed the Driver Improvement Monitoring and Security System (DIMSS), an integrated vehicle monitoring solution designed to address these operational needs.",
+            "DIMSS brought together vehicle location, journey history, diagnostic information, driver-safety monitoring and operational reporting."
+          ]
+        },
+        {
+          "id": "intendedValue",
+          "heading": "Technology applied to a real operational challenge.",
+          "paragraphs": [
+            "The engagement focused on clearer vehicle information, safer fleet oversight and more informed operational reporting.",
+            "Clearer visibility into vehicle location",
+            "Context for reviewing driver behaviour",
+            "Better access to travel history and events",
+            "Support for vehicle and fleet safety oversight",
+            "More informed operational reporting"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "catamaran-group",
+      "title": "Bathymetric Survey for the Proposed Agge Deep Seaport",
+      "kind": "documentary-profile",
+      "summary": "A bathymetric surveying and underwater feature-mapping engagement supporting technical design considerations for the proposed Agge Deep Seaport in Bayelsa State.",
+      "industry": "Infrastructure projects",
+      "technologyCategory": "Infrastructure Technology and Consulting",
+      "seo": {
+        "title": "Bathymetric Survey for the Proposed Agge Deep Seaport | Burnsley Technologies",
+        "description": "A Burnsley case study covering bathymetric surveying and underwater feature mapping for the proposed Agge Deep Seaport in Bayelsa State."
+      },
+      "clientName": "Catamaran Group",
+      "clientLogo": {
+        "id": "4c86743a-c0ac-4582-9f60-3d49db712390"
+      },
+      "images": {
+        "hero": {
+          "id": "6a521152-7ede-4220-8689-34a306995990"
+        },
+        "feature": {
+          "id": "5cd319b9-25da-4c86-ae03-b04dc15d4c30"
+        }
+      },
+      "details": [
+        {
+          "label": "Organisation",
+          "value": "Catamaran Nigeria Limited"
+        },
+        {
+          "label": "Project",
+          "value": "Proposed Agge Deep Seaport"
+        },
+        {
+          "label": "Location",
+          "value": "Bayelsa State, Nigeria"
+        },
+        {
+          "label": "Category",
+          "value": "Infrastructure Technology and Consulting"
+        },
+        {
+          "label": "Contribution",
+          "value": "Bathymetric survey and underwater feature mapping"
+        }
+      ],
+      "relatedServices": [
+        "technology-consulting"
+      ],
+      "relatedSectors": [],
+      "sections": [
+        {
+          "id": "section-1",
+          "heading": "Project Context",
+          "paragraphs": [
+            "Catamaran Nigeria Limited was involved in consultancy work for the proposed Agge Deep Seaport in Bayelsa State. The project required information about coastal and underwater conditions to support design considerations."
+          ]
+        },
+        {
+          "id": "section-2",
+          "heading": "The Challenge",
+          "paragraphs": [
+            "The proposed development required accurate information about water depths, seabed profiles and underwater features around the study area."
+          ]
+        },
+        {
+          "id": "section-3",
+          "heading": "Burnsley's Contribution",
+          "paragraphs": [
+            "Burnsley conducted a bathymetric survey to identify the sea and riverbed profile in the vicinity of the proposed port. Additional measurements mapped underwater features and potential obstructions."
+          ]
+        },
+        {
+          "id": "section-4",
+          "heading": "Technologies Used",
+          "paragraphs": [
+            "The survey used positioning, heading, echo-sounding, surveying and field-measurement equipment.",
+            "Positioning and heading: C-Nav GNSS positioning equipment and Hemisphere heading equipment.",
+            "Hydrographic survey: Teledyne Odom Echotrac dual-frequency echo sounder and HYPACK hydrographic surveying software.",
+            "Survey measurement: GPS and GIS tools, tide gauge, gyro compass, Leica surveying equipment and current meter."
+          ]
+        },
+        {
+          "id": "section-5",
+          "heading": "Project Significance",
+          "paragraphs": [
+            "The bathymetric data helped Arup understand the underwater terrain and informed design considerations for the proposed port."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "speckeye-technology",
+      "title": "Multi-Service Digital Kiosk",
+      "kind": "documentary-profile",
+      "summary": "A collaboration with Speckeye Technology on a digital kiosk solution for customer identification, payments, subscriptions and engagement at exhibitions and events.",
+      "industry": "Digital products and services",
+      "technologyCategory": "Digital Technology and Automation",
+      "seo": {
+        "title": "Multi-Service Digital Kiosk | Burnsley Technologies",
+        "description": "A Burnsley collaboration with Speckeye Technology on a multi-service digital kiosk for customer-facing processes at exhibitions and events."
+      },
+      "clientName": "Speckeye Technology",
+      "clientLogo": {
+        "id": "ecceb7d5-c487-4cf6-b8c4-2b702a63b447"
+      },
+      "images": {
+        "hero": {
+          "id": "490b4175-8505-487b-9788-f73521a2d1c1"
+        },
+        "feature": {
+          "id": "40ff5ac5-bd5b-427f-858f-833389b4f557"
+        }
+      },
+      "details": [
+        {
+          "label": "Technology collaborator",
+          "value": "Speckeye Technology"
+        },
+        {
+          "label": "Business context",
+          "value": "Gambeta News and AfriStructure Magazine"
+        },
+        {
+          "label": "Setting",
+          "value": "Exhibitions and events"
+        },
+        {
+          "label": "Category",
+          "value": "Digital Technology and Automation"
+        },
+        {
+          "label": "Contribution",
+          "value": "Multi-service digital kiosk solution"
+        }
+      ],
+      "relatedServices": [
+        "technology-consulting"
+      ],
+      "relatedSectors": [],
+      "sections": [
+        {
+          "id": "section-1",
+          "heading": "Project Context",
+          "paragraphs": [
+            "Gambeta News and AfriStructure Magazine required more convenient ways for visitors to interact with their services at exhibitions and events."
+          ]
+        },
+        {
+          "id": "section-2",
+          "heading": "The Challenge",
+          "paragraphs": [
+            "The business needed to simplify customer identification, publication subscriptions, magazine transactions and visitor engagement."
+          ]
+        },
+        {
+          "id": "section-3",
+          "heading": "Burnsley's Contribution",
+          "paragraphs": [
+            "Burnsley collaborated with Speckeye Technology on a multi-service digital kiosk solution designed to automate selected customer-facing processes."
+          ]
+        },
+        {
+          "id": "section-4",
+          "heading": "Solution Features",
+          "paragraphs": [
+            "The solution combined an interface, device and business-system approach across the following feature areas.",
+            "Customer interaction: Interactive touchscreen, customer identification, automated information capture, digital forms and signatures.",
+            "Transactions and subscriptions: Payment functionality, subscription support and receipt printing.",
+            "Connected operations: Network communication, back-office system integration and device monitoring."
+          ]
+        },
+        {
+          "id": "section-5",
+          "heading": "Project Significance",
+          "paragraphs": [
+            "The collaboration demonstrates how integrated digital interfaces, devices and business systems can make customer-facing processes more efficient."
+          ]
+        }
+      ]
+    }
+  ],
+  "review": [
+    "speckeye-technology-visits-burnsley-port-harcourt: original publication date absent; first publish uses server date.",
+    "burnsley-summer-digital-skills-camp: original publication date absent; first publish uses server date.",
+    "rivers-state-university-technology-event: original publication date absent; first publish uses server date.",
+    "nigeria-society-of-engineers-software-training: original publication date absent; first publish uses server date.",
+    "totalenergies-telematics-invitation: original publication date absent; first publish uses server date.",
+    "indorama-petrochemicals-telematics-invitation: original publication date absent; first publish uses server date.",
+    "chisco-motors-telematics-invitation: original publication date absent; first publish uses server date.",
+    "george-okoroma-fidic-africa-digital-magazine: original publication date absent; first publish uses server date.",
+    "call-bob-nigeria-vehicle-telematics: missing featured image; select an image before publishing.",
+    "call-bob-nigeria-vehicle-telematics: original publication date absent; first publish uses server date.",
+    "digivate360-metaboostyourbusinessng-campaign: original publication date absent; first publish uses server date.",
+    "totalenergies: CMS schema flattens rich case study layouts; retain original page until mapped and reviewed.",
+    "catamaran-group: CMS schema flattens rich case study layouts; retain original page until mapped and reviewed.",
+    "speckeye-technology: CMS schema flattens rich case study layouts; retain original page until mapped and reviewed."
+  ]
+}
